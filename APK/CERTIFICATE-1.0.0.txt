@@ -1,0 +1,29 @@
+Signing certificate of MySupermarket-1.0.0.apk
+(extracted with: keytool -printcert -jarfile MySupermarket-1.0.0.apk)
+
+Signer #1:
+
+Certificate #1:
+Owner: CN=Hamid Yarali, OU=My Supermarket, O=Hamid & Hamed Yarali, L=Tehran, C=IR
+Issuer: CN=Hamid Yarali, OU=My Supermarket, O=Hamid & Hamed Yarali, L=Tehran, C=IR
+Serial number: 3fe97deb564764c5
+Valid from: Sun Dec 13 22:29:40 PST 2026 until: Mon Dec 04 22:29:40 PST 2062
+Certificate fingerprints:
+	 SHA1: FC:1B:E0:D8:5D:72:2D:B5:FD:AE:91:7B:57:CA:3E:34:CF:67:5A:60
+	 SHA256: 97:E5:81:AD:61:E6:9C:18:93:F5:EF:4E:32:04:4A:EB:65:01:D7:C6:2E:84:C2:88:7A:6D:B3:75:0D:79:B0:04
+Signature algorithm name: SHA256withRSA
+Subject Public Key Algorithm: 4096-bit RSA key
+Version: 3
+
+Extensions: 
+
+#1: ObjectId: 2.5.29.14 Criticality=false
+SubjectKeyIdentifier [
+KeyIdentifier [
+0000: A6 56 06 18 70 15 F3 F3   6F 8D 4D 4C CE D5 78 26  .V..p...o.ML..x&
+0010: 99 0E 24 39                                        ..$9
+]
+]
+
+
+

@@ -1,0 +1,65 @@
+================================================================
+ Myket — store listing texts (English)
+ My Supermarket | package: com.hamidyarali.mysupermarket | version 1.0.0 (code 10000)
+ Developers: Hamid Yarali & Hamed Yarali
+================================================================
+
+--- App name (no price, rating or emoji) ---
+My Supermarket
+
+--- Short description (~70 characters) ---
+Build a 3D supermarket: order stock, hire staff, serve customers, grow.
+
+--- Suggested category ---
+Games > Simulation (fallback: Games > Strategy)
+
+--- Full description ---
+My Supermarket is a 3D business simulation and retail tycoon game for Android. You start with a small shop and grow it into a large supermarket chain. The game is fully offline, has complete Persian (right-to-left) and English interfaces, contains no ads and no in-app purchases, and needs no permissions.
+
+What you do in the game:
+
+• Order stock: 577 distinct products in 13 categories (staples, dairy, fruit & vegetables, meat, bakery, drinks, snacks, personal care, cleaning, household, baby, pets and seasonal) from 10 wholesalers with different minimum orders, delivery times, quality and bulk discounts.
+• Receive trucks: delivery trucks arrive and you can unload them yourself, or hire a goods receiver.
+• Run the warehouse: capacity, cold room and freezer, FIFO stock rotation, expiry dates and waste.
+• Stock the shelves: choose the product and the price for each shelf slot; refill everything with one button.
+• Serve customers: 12 customer types with shopping lists, patience, queues, satisfaction and even shoplifting. Pricing, reputation and marketing change how many come.
+• Work the register yourself: scan the items, give exact change with banknotes or take a card payment — or hire cashiers.
+• Hire staff: 12 job roles. Seven (cashier, shelf stocker, cleaner, goods receiver, warehouse keeper, security guard, store manager) are visible and work in the 3D store; five (ordering, transport, accountant, marketer, branch manager) are back-office roles that improve cost and speed.
+• Build your store: 7 store levels, 42 pieces of equipment, a build mode (place, move, rotate, recolor, sell), floors and walls, parking and expansion.
+• The city of Shopville with 9 districts: each has its own rent, foot traffic, wealth level and rival; open branches, use a central warehouse and a delivery fleet.
+• A living economy: seasons, weekdays, rush hours, 6 competing stores, 12 random events (equipment breakdowns, power cuts, delayed trucks…) and inflation.
+• Finance: a daily ledger (revenue, wages, rent, power, transport, waste, theft, marketing, maintenance, tax), a 14-day trend chart and per-product profitability.
+• 4 game modes: Story, Free, Challenge (6 challenges) and Tycoon.
+• 31 missions, 8 achievements, daily rewards, a day/night cycle and a calendar.
+• 3 save slots with autosave and protection against corrupted files (automatic backup). The game also saves when it goes to the background.
+• LOW / MEDIUM / HIGH graphics (auto-detected) and adaptive resolution for weaker phones.
+
+Technical:
+• Works without internet • No ads • No in-app purchases • No permissions • Small download (under 1 MB)
+• Android 7.0 and up • Landscape only • Android back button supported.
+
+Note: the promotional images are frames of the running game rendered on a computer (simulation), not photos of a physical phone screen.
+
+--- What's new ---
+First release: ordering and warehouse, shelf stocking, customers and checkout, staff, store building, city and branches, 4 game modes, Persian and English.
+
+--- Note for the reviewer ---
+• The game is fully offline and has no Android permissions, ads or in-app purchases.
+• Quick look: New Game > "Free" mode (start money and level are selectable) > Start. From the bottom bar open "Orders" and buy a few products; when the truck arrives (the ×4 speed button makes it faster) walk to the loading dock and tap "Unload", then use "Shelves" to stock products and wait for customers. Next to a register the "Serve" button appears, so you can try manual checkout.
+• The 💎 panel only shows in-game packs paid with gems that are earned by playing; there is no real-money payment or ad in this version.
+• You can switch between Persian and English with the language button in the main menu.
+• Back button: it closes dialogs first, then opens the pause menu; it leaves the app only from the main menu.
+• The game runs in landscape and saves progress automatically.
+• Developers: Hamid Yarali and Hamed Yarali.
+
+--- Screenshots (1600x900, folder Screenshots/en) ---
+01 main menu, 02 store, 03 close-up, 04 orders, 05 shelves, 06 warehouse, 07 products, 08 staff, 09 finance, 10 city map, 11 build mode, 12 checkout
+(Image 00 is a promo poster and can be used as a feature graphic / banner.)
+Icon: Logo/icon-512.png
+
+--- Rules & timing (reminder) ---
+• Check the review time in the Myket developer panel itself; this package does not promise any number on Myket's behalf.
+• The name, description and images must not contain a price, rating, emoji or false claims — these texts were written that way.
+• Use the same signing key (Keystore/) for every later update.
+• Check the field length limits (name / short / full description) in Myket's form and trim if needed; every section can be shortened independently.
+• Use this same APK (the ad-free, purchase-free build) for Myket too; Myket's billing/ads services are not integrated in this version.
